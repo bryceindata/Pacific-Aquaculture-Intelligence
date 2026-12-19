@@ -4,6 +4,9 @@
 
 PAI connects sales, pricing, production, inventory and environmental observations to help producers investigate business performance and evaluate next-best actions.
 
+Use this link to access the dashboard:
+https://pacific-aquaculture-intelligence.streamlit.app
+
 > **Important:** This repository ships with synthetic demonstration data. It is not an operational aquaculture monitoring system, a fish-health diagnostic tool, a regulatory compliance tool, or evidence of actual seafood market trends. Replace assumptions with validated producer, buyer and sensor data before using outputs for real decisions.
 
 ## Included modules
